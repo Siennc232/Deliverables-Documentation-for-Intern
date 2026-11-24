@@ -61,6 +61,21 @@ The project starts with a BSM pricing benchmark, then plans Heston Monte Carlo s
 | Combined W06–W08 research report (HTML) | [W06-W08_Research_Report.html](04_Reports/weekly/W06-W08_Research_Report.html) |
 | Combined W06–W08 research report (PDF) | [W06-W08_Research_Report.pdf](04_Reports/weekly/W06-W08_Research_Report.pdf) |
 
+## Weeks 9–12 deliverables
+
+| Deliverable | File |
+|----|----|
+| W09–W10 label audit and convergence notebook | [W09_10_Heston_Label_Audit.ipynb](03_Code/W09_10_Heston_Label_Audit.ipynb) |
+| W09–W10 research report (Markdown) | [W09_W10_Combined_Research_Progress_Report.md](04_Reports/weekly/W09_W10_Combined_Research_Progress_Report.md) |
+| W09–W10 research report (HTML/PDF) | [HTML](04_Reports/weekly/W09_W10_Combined_Research_Progress_Report.html) / [PDF](04_Reports/weekly/W09_W10_Combined_Research_Progress_Report.pdf) |
+| W11 Fourier benchmark notebook | [W11_Heston_Fourier_Benchmark.ipynb](03_Code/W11_Heston_Fourier_Benchmark.ipynb) |
+| W12 final validation notebook | [W12_Final_Validation.ipynb](03_Code/W12_Final_Validation.ipynb) |
+| W11–W12 research report (Markdown) | [W11_W12_Combined_Research_Progress_Report.md](04_Reports/weekly/W11_W12_Combined_Research_Progress_Report.md) |
+| W11–W12 research report (HTML/PDF) | [HTML](04_Reports/weekly/W11_W12_Combined_Research_Progress_Report.html) / [PDF](04_Reports/weekly/W11_W12_Combined_Research_Progress_Report.pdf) |
+| W09–W12 annotated study guide and mentor log | [W09_W12_Annotated_Study_Guide_and_Mentor_Log.md](06_Research_Notes/study%20guide/W09_W12_Annotated_Study_Guide_and_Mentor_Log.md) |
+
+Processed artifacts include W09 label-audit candidates, W10 convergence summaries, W11 Fourier audits and validation, and W12 cross-validation, predictions, model comparisons, bootstrap summaries, and final metrics under [`02_Data/processed`](02_Data/processed/). The W12 Fourier-trained comparison model is [W12_Fourier_Comparison_Model.joblib](03_Code/models/W12_Fourier_Comparison_Model.joblib). The reports include the corresponding W09–W12 figures.
+
 No separate Week_01_Submission directory is used. Word documents are intentionally excluded from this repository. References to the private Word learning record in research documents are historical; that file is not published here.
 
 ## Data and validation status
@@ -79,4 +94,4 @@ The reusable module is `03_Code/src/W01_data_extraction.py`. With `03_Code` on P
 
 ## Next stage
 
-Weeks 6–8 generated synthetic Heston pricing data, trained and compared direct-pricing ML models, and evaluated pricing robustness and Greeks consistency. W07 test-error diagnostics compare ML pricing errors with Monte Carlo label uncertainty. Further work can expand market calibration and stress testing beyond the current synthetic data and parameter ranges.
+Weeks 9–12 audited the synthetic Heston labels, cross-checked them with Fourier pricing, and compared ML training against the Fourier reference. Next priorities are improved numerical-label validation and style-consistent JPM option calibration; the current surrogate is not intended for hedging.

@@ -76,6 +76,18 @@ The project starts with a BSM pricing benchmark, then plans Heston Monte Carlo s
 
 Processed artifacts include W09 label-audit candidates, W10 convergence summaries, W11 Fourier audits and validation, and W12 cross-validation, predictions, model comparisons, bootstrap summaries, and final metrics under [`02_Data/processed`](02_Data/processed/). The W12 Fourier-trained comparison model is [W12_Fourier_Comparison_Model.joblib](03_Code/models/W12_Fourier_Comparison_Model.joblib). The reports include the corresponding W09–W12 figures.
 
+## Weeks 13–14 deliverables
+
+| Deliverable | File |
+|----|----|
+| W13 ML/Fourier accuracy and runtime benchmark | [W13_ML_Fourier_Benchmark.ipynb](03_Code/W13_ML_Fourier_Benchmark.ipynb) |
+| W14 American-option pricing and CRR analysis | [W14_American_Option_Pricing.ipynb](03_Code/W14_American_Option_Pricing.ipynb) |
+| W13 accuracy, quadrature, and runtime outputs | [`02_Data/processed`](02_Data/processed/) (`W13_*.csv`) |
+| W14 CRR convergence and early-exercise outputs | [W14_CRR_Convergence.csv](02_Data/processed/W14_CRR_Convergence.csv), [W14_Early_Exercise_Premium.csv](02_Data/processed/W14_Early_Exercise_Premium.csv) |
+| W13/W14 benchmark figures | [`04_Reports/weekly/figures`](04_Reports/weekly/figures/) |
+
+The W14 option-chain snapshot is not included because its recorded retrieval date is later than this repository update.
+
 No separate Week_01_Submission directory is used. Word documents are intentionally excluded from this repository. References to the private Word learning record in research documents are historical; that file is not published here.
 
 ## Data and validation status
@@ -94,4 +106,4 @@ The reusable module is `03_Code/src/W01_data_extraction.py`. With `03_Code` on P
 
 ## Next stage
 
-Weeks 9–12 audited the synthetic Heston labels, cross-checked them with Fourier pricing, and compared ML training against the Fourier reference. Next priorities are improved numerical-label validation and style-consistent JPM option calibration; the current surrogate is not intended for hedging.
+Weeks 9–12 audited the synthetic Heston labels and compared Fourier pricing with ML. Weeks 13–14 benchmarked pricing accuracy/runtime and explored American-option early-exercise premiums with CRR trees. Market calibration and hedging validation remain future work.

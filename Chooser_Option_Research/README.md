@@ -85,8 +85,11 @@ Processed artifacts include W09 label-audit candidates, W10 convergence summarie
 | W13 accuracy, quadrature, and runtime outputs | [`02_Data/processed`](02_Data/processed/) (`W13_*.csv`) |
 | W14 CRR convergence and early-exercise outputs | [W14_CRR_Convergence.csv](02_Data/processed/W14_CRR_Convergence.csv), [W14_Early_Exercise_Premium.csv](02_Data/processed/W14_Early_Exercise_Premium.csv) |
 | W13/W14 benchmark figures | [`04_Reports/weekly/figures`](04_Reports/weekly/figures/) |
+| W13–W14 combined progress report (Markdown) | [W13_W14_Combined_Research_Progress_Report.md](04_Reports/weekly/W13_W14_Combined_Research_Progress_Report.md) |
+| W13–W14 combined progress report (HTML/PDF) | [HTML](04_Reports/weekly/W13_W14_Combined_Research_Progress_Report.html) / [PDF](04_Reports/weekly/W13_W14_Combined_Research_Progress_Report.pdf) |
+| W14 JPM option-chain snapshot (retrieved Dec. 1, 2026, Chicago time) | [W14_JPM_Option_Chain_20261202T032634Z.csv](02_Data/processed/W14_JPM_Option_Chain_20261202T032634Z.csv) |
 
-The W14 option-chain snapshot is not included because its recorded retrieval date is later than this repository update.
+The option-chain filename uses a UTC timestamp; the CSV's retrieval times correspond to December 1, 2026, Chicago time.
 
 No separate Week_01_Submission directory is used. Word documents are intentionally excluded from this repository. References to the private Word learning record in research documents are historical; that file is not published here.
 

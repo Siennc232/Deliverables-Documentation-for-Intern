@@ -86,6 +86,7 @@ Processed artifacts include W09 label-audit candidates, W10 convergence summarie
 | W14 CRR convergence and early-exercise outputs | [W14_CRR_Convergence.csv](02_Data/processed/W14_CRR_Convergence.csv), [W14_Early_Exercise_Premium.csv](02_Data/processed/W14_Early_Exercise_Premium.csv) |
 | W13/W14 benchmark figures | [`04_Reports/weekly/figures`](04_Reports/weekly/figures/) |
 | W13–W14 combined progress report (Markdown) | [W13_W14_Combined_Research_Progress_Report.md](04_Reports/weekly/W13_W14_Combined_Research_Progress_Report.md) |
+| W13–W14 combined progress report (Dec. 2 update with mentor feedback and next-stage plan) | [W13_W14_Combined_Research_Progress_Report_Updated_2026-12-02.md](04_Reports/weekly/W13_W14_Combined_Research_Progress_Report_Updated_2026-12-02.md) |
 | W13–W14 combined progress report (HTML/PDF) | [HTML](04_Reports/weekly/W13_W14_Combined_Research_Progress_Report.html) / [PDF](04_Reports/weekly/W13_W14_Combined_Research_Progress_Report.pdf) |
 | W14 JPM option-chain snapshot (retrieved Dec. 1, 2026, Chicago time) | [W14_JPM_Option_Chain_20261202T032634Z.csv](02_Data/processed/W14_JPM_Option_Chain_20261202T032634Z.csv) |
 

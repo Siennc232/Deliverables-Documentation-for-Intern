@@ -92,6 +92,17 @@ Processed artifacts include W09 label-audit candidates, W10 convergence summarie
 
 The option-chain filename uses a UTC timestamp; the CSV's retrieval times correspond to December 1, 2026, Chicago time.
 
+## Weeks 15–16 deliverables
+
+| Deliverable | File |
+|----|----|
+| W15 Heston Asian-option Monte Carlo notebook | [W15_Heston_Asian_Pricing.ipynb](03_Code/W15_Heston_Asian_Pricing.ipynb) |
+| W15 GBM validation, Monte Carlo convergence, and sensitivity outputs | [GBM validation](02_Data/processed/W15_Asian_GBM_Validation.csv), [convergence](02_Data/processed/W15_Asian_MC_Convergence.csv), [sensitivity](02_Data/processed/W15_Asian_Sensitivity.csv) |
+| W15 Asian-option benchmark figures | [Path-count convergence](04_Reports/weekly/figures/W15_Asian_Path_Count.png), [time-step convergence](04_Reports/weekly/figures/W15_Asian_Time_Steps.png), [sensitivity](04_Reports/weekly/figures/W15_Asian_Sensitivity.png) |
+| W16 Barone–Adesi–Whaley and CRR benchmark notebook | [W16_BAW_CRR_Benchmark.ipynb](03_Code/W16_BAW_CRR_Benchmark.ipynb) |
+| W16 168-case benchmark and error summary | [benchmark](02_Data/processed/W16_BAW_CRR_Benchmark.csv), [error summary](02_Data/processed/W16_BAW_CRR_Error_Summary.csv) |
+| W16 BAW/CRR premium and error figures | [Call premium](04_Reports/weekly/figures/W16_BAW_CRR_call_Premium.png), [call error](04_Reports/weekly/figures/W16_BAW_CRR_call_Error.png), [put premium](04_Reports/weekly/figures/W16_BAW_CRR_put_Premium.png), [put error](04_Reports/weekly/figures/W16_BAW_CRR_put_Error.png) |
+
 No separate Week_01_Submission directory is used. Word documents are intentionally excluded from this repository. References to the private Word learning record in research documents are historical; that file is not published here.
 
 ## Data and validation status

@@ -102,6 +102,8 @@ The option-chain filename uses a UTC timestamp; the CSV's retrieval times corres
 | W16 Barone–Adesi–Whaley and CRR benchmark notebook | [W16_BAW_CRR_Benchmark.ipynb](03_Code/W16_BAW_CRR_Benchmark.ipynb) |
 | W16 168-case benchmark and error summary | [benchmark](02_Data/processed/W16_BAW_CRR_Benchmark.csv), [error summary](02_Data/processed/W16_BAW_CRR_Error_Summary.csv) |
 | W16 BAW/CRR premium and error figures | [Call premium](04_Reports/weekly/figures/W16_BAW_CRR_call_Premium.png), [call error](04_Reports/weekly/figures/W16_BAW_CRR_call_Error.png), [put premium](04_Reports/weekly/figures/W16_BAW_CRR_put_Premium.png), [put error](04_Reports/weekly/figures/W16_BAW_CRR_put_Error.png) |
+| W15–W16 combined progress report | [Markdown](04_Reports/weekly/W15_W16_Combined_Research_Progress_Report.md), [HTML](04_Reports/weekly/W15_W16_Combined_Research_Progress_Report.html), [PDF](04_Reports/weekly/W15_W16_Combined_Research_Progress_Report.pdf) |
+| W17-preparation 1D finite-difference pilot output and figure | [W17_1D_FDM_Pilot.csv](02_Data/processed/W17_1D_FDM_Pilot.csv), [grid-refinement figure](04_Reports/weekly/figures/W17_1D_FDM_Pilot_Convergence.png) |
 
 No separate Week_01_Submission directory is used. Word documents are intentionally excluded from this repository. References to the private Word learning record in research documents are historical; that file is not published here.
 

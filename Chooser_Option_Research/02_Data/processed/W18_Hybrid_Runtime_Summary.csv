@@ -1,0 +1,8 @@
+,0
+Reference_Runtime_s,95.96768570819404
+Estimated_Hybrid_Runtime_s,61.99303717177827
+Estimated_Speedup,1.5480397490814082
+Estimated_Runtime_Reduction_pct,35.40217551949875
+Policy_MAE_vs_FDM,0.0010178546217223623
+Policy_Max_Error_vs_FDM,0.008173343899208874
+Unstable_Reference_Cases,4.0

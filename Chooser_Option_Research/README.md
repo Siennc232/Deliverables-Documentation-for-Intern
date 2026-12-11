@@ -117,6 +117,17 @@ The option-chain filename uses a UTC timestamp; the CSV's retrieval times corres
 | W17 BAW threshold and policy-validation outputs | [threshold search](02_Data/processed/W17_BAW_Threshold_Search.csv), [validation](02_Data/processed/W17_BAW_Policy_Validation.csv), [held-out test](02_Data/processed/W17_BAW_Policy_Heldout_Test.csv), [test summary](02_Data/processed/W17_BAW_Policy_Test_Summary.csv) |
 | W17 BAW applicability and policy figures | [call applicability](04_Reports/weekly/figures/W17_BAW_call_Applicability.png), [put applicability](04_Reports/weekly/figures/W17_BAW_put_Applicability.png), [decision tree](04_Reports/weekly/figures/W17_BAW_Decision_Tree.png) |
 
+## Week 18 deliverables
+
+| Deliverable | File |
+|----|----|
+| W18 American Heston finite-difference notebook | [W18_American_Heston_FDM.ipynb](03_Code/W18_American_Heston_FDM.ipynb) |
+| W18 Heston calibration-comparison notebook | [W18_Heston_Calibration_Comparison.ipynb](03_Code/W18_Heston_Calibration_Comparison.ipynb) |
+| W18 Heston FDM convergence and validation outputs | [convergence](02_Data/processed/W18_Heston_FDM_Convergence.csv), [GBM validation](02_Data/processed/W18_Heston_FDM_GBM_Validation.csv), [parameter bounds](02_Data/processed/W18_Heston_FDM_Bounds.csv) |
+| W18 American premium, calibration, and parameter-recovery outputs | [synthetic quotes](02_Data/processed/W18_Synthetic_American_Quotes.csv), [adjusted quotes](02_Data/processed/W18_Calibration_Adjusted_Quotes.csv), [pricing evaluation](02_Data/processed/W18_Calibration_Pricing_Evaluation.csv), [error summary](02_Data/processed/W18_Calibration_Error_Summary.csv), [calibration parameters](02_Data/processed/W18_Heston_Calibration_Parameters.csv), [parameter recovery](02_Data/processed/W18_Parameter_Recovery.csv) |
+| W18 hybrid-policy benchmark and transfer outputs | [hybrid benchmark](02_Data/processed/W18_Heston_Hybrid_Benchmark.csv), [checkpoint](02_Data/processed/W18_Heston_Hybrid_Checkpoint.csv), [held-out policy](02_Data/processed/W18_Heston_Policy_Heldout.csv), [policy summary](02_Data/processed/W18_Heston_Policy_Summary.csv), [threshold search](02_Data/processed/W18_Heston_Threshold_Search.csv), [runtime summary](02_Data/processed/W18_Hybrid_Runtime_Summary.csv), [W17 transfer summary](02_Data/processed/W18_W17_Policy_Transfer_Summary.csv) |
+| W18 benchmark figures | [FDM convergence](04_Reports/weekly/figures/W18_Heston_FDM_Convergence.png), [premium comparison](04_Reports/weekly/figures/W18_Heston_Premium_Comparison.png), [calibration comparison](04_Reports/weekly/figures/W18_Heston_Calibration_Comparison.png), [threshold selection](04_Reports/weekly/figures/W18_Heston_Threshold_Selection.png) |
+
 No separate Week_01_Submission directory is used. Word documents are intentionally excluded from this repository. References to the private Word learning record in research documents are historical; that file is not published here.
 
 ## Data and validation status
@@ -135,4 +146,4 @@ The reusable module is `03_Code/src/W01_data_extraction.py`. With `03_Code` on P
 
 ## Next stage
 
-Weeks 9–12 audited the synthetic Heston labels and compared Fourier pricing with ML. Weeks 13–14 benchmarked pricing accuracy/runtime and explored American-option early-exercise premiums with CRR trees. Week 17 developed adaptive Asian Monte Carlo precision allocation and tested a group-split BAW applicability policy. Market calibration and hedging validation remain future work.
+Weeks 9–12 audited the synthetic Heston labels and compared Fourier pricing with ML. Weeks 13–14 benchmarked pricing accuracy/runtime and explored American-option early-exercise premiums with CRR trees. Week 17 developed adaptive Asian Monte Carlo precision allocation and tested a group-split BAW applicability policy. Week 18 compared Heston FDM calibration and hybrid-policy behavior. Market calibration and hedging validation remain future work.

@@ -1,0 +1,3 @@
+Policy,Cases,BAW_Selected,Reference_Selected,BAW_Coverage_pct,False_Safe_Count,False_Safe_Rate_pct
+Simple Threshold,480,220,260,45.833333333333336,0,0.0
+Conservative Decision Tree,480,229,251,47.708333333333336,0,0.0

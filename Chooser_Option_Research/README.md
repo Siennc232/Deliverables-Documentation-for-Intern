@@ -105,6 +105,18 @@ The option-chain filename uses a UTC timestamp; the CSV's retrieval times corres
 | W15–W16 combined progress report | [Markdown](04_Reports/weekly/W15_W16_Combined_Research_Progress_Report.md), [HTML](04_Reports/weekly/W15_W16_Combined_Research_Progress_Report.html), [PDF](04_Reports/weekly/W15_W16_Combined_Research_Progress_Report.pdf) |
 | W17-preparation 1D finite-difference pilot output and figure | [W17_1D_FDM_Pilot.csv](02_Data/processed/W17_1D_FDM_Pilot.csv), [grid-refinement figure](04_Reports/weekly/figures/W17_1D_FDM_Pilot_Convergence.png) |
 
+## Week 17 deliverables
+
+| Deliverable | File |
+|----|----|
+| W17 adaptive Heston Asian Monte Carlo notebook | [W17_Asian_Adaptive_MC.ipynb](03_Code/W17_Asian_Adaptive_MC.ipynb) |
+| W17 adaptive Asian benchmark and summary | [benchmark](02_Data/processed/W17_Asian_Adaptive_MC_Benchmark.csv), [summary](02_Data/processed/W17_Asian_Adaptive_MC_Summary.csv) |
+| W17 Asian precision and adaptive-MC figures | [precision/runtime](04_Reports/weekly/figures/W17_Asian_Precision_Runtime.png), [research mode](04_Reports/weekly/figures/W17_Asian_Adaptive_research.png), [production mode](04_Reports/weekly/figures/W17_Asian_Adaptive_production.png) |
+| W17 BAW applicability notebook | [W17_BAW_Applicability_Grid.ipynb](03_Code/W17_BAW_Applicability_Grid.ipynb) |
+| W17 2,400-case BAW applicability benchmark and summary | [grid](02_Data/processed/W17_BAW_Applicability_Grid.csv), [summary](02_Data/processed/W17_BAW_Applicability_Summary.csv), [checkpoint](02_Data/processed/W17_BAW_Applicability_Checkpoint.csv) |
+| W17 BAW threshold and policy-validation outputs | [threshold search](02_Data/processed/W17_BAW_Threshold_Search.csv), [validation](02_Data/processed/W17_BAW_Policy_Validation.csv), [held-out test](02_Data/processed/W17_BAW_Policy_Heldout_Test.csv), [test summary](02_Data/processed/W17_BAW_Policy_Test_Summary.csv) |
+| W17 BAW applicability and policy figures | [call applicability](04_Reports/weekly/figures/W17_BAW_call_Applicability.png), [put applicability](04_Reports/weekly/figures/W17_BAW_put_Applicability.png), [decision tree](04_Reports/weekly/figures/W17_BAW_Decision_Tree.png) |
+
 No separate Week_01_Submission directory is used. Word documents are intentionally excluded from this repository. References to the private Word learning record in research documents are historical; that file is not published here.
 
 ## Data and validation status
@@ -123,4 +135,4 @@ The reusable module is `03_Code/src/W01_data_extraction.py`. With `03_Code` on P
 
 ## Next stage
 
-Weeks 9–12 audited the synthetic Heston labels and compared Fourier pricing with ML. Weeks 13–14 benchmarked pricing accuracy/runtime and explored American-option early-exercise premiums with CRR trees. Market calibration and hedging validation remain future work.
+Weeks 9–12 audited the synthetic Heston labels and compared Fourier pricing with ML. Weeks 13–14 benchmarked pricing accuracy/runtime and explored American-option early-exercise premiums with CRR trees. Week 17 developed adaptive Asian Monte Carlo precision allocation and tested a group-split BAW applicability policy. Market calibration and hedging validation remain future work.

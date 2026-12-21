@@ -116,6 +116,7 @@ The option-chain filename uses a UTC timestamp; the CSV's retrieval times corres
 | W17 2,400-case BAW applicability benchmark and summary | [grid](02_Data/processed/W17_BAW_Applicability_Grid.csv), [summary](02_Data/processed/W17_BAW_Applicability_Summary.csv), [checkpoint](02_Data/processed/W17_BAW_Applicability_Checkpoint.csv) |
 | W17 BAW threshold and policy-validation outputs | [threshold search](02_Data/processed/W17_BAW_Threshold_Search.csv), [validation](02_Data/processed/W17_BAW_Policy_Validation.csv), [held-out test](02_Data/processed/W17_BAW_Policy_Heldout_Test.csv), [test summary](02_Data/processed/W17_BAW_Policy_Test_Summary.csv) |
 | W17 BAW applicability and policy figures | [call applicability](04_Reports/weekly/figures/W17_BAW_call_Applicability.png), [put applicability](04_Reports/weekly/figures/W17_BAW_put_Applicability.png), [decision tree](04_Reports/weekly/figures/W17_BAW_Decision_Tree.png) |
+| W17 research progress report | [Markdown](04_Reports/weekly/W17_Research_Progress_Report.md), [HTML](04_Reports/weekly/W17_Research_Progress_Report.html), [PDF](04_Reports/weekly/W17_Research_Progress_Report.pdf) |
 
 ## Week 18 deliverables
 
@@ -127,6 +128,7 @@ The option-chain filename uses a UTC timestamp; the CSV's retrieval times corres
 | W18 American premium, calibration, and parameter-recovery outputs | [synthetic quotes](02_Data/processed/W18_Synthetic_American_Quotes.csv), [adjusted quotes](02_Data/processed/W18_Calibration_Adjusted_Quotes.csv), [pricing evaluation](02_Data/processed/W18_Calibration_Pricing_Evaluation.csv), [error summary](02_Data/processed/W18_Calibration_Error_Summary.csv), [calibration parameters](02_Data/processed/W18_Heston_Calibration_Parameters.csv), [parameter recovery](02_Data/processed/W18_Parameter_Recovery.csv) |
 | W18 hybrid-policy benchmark and transfer outputs | [hybrid benchmark](02_Data/processed/W18_Heston_Hybrid_Benchmark.csv), [checkpoint](02_Data/processed/W18_Heston_Hybrid_Checkpoint.csv), [held-out policy](02_Data/processed/W18_Heston_Policy_Heldout.csv), [policy summary](02_Data/processed/W18_Heston_Policy_Summary.csv), [threshold search](02_Data/processed/W18_Heston_Threshold_Search.csv), [runtime summary](02_Data/processed/W18_Hybrid_Runtime_Summary.csv), [W17 transfer summary](02_Data/processed/W18_W17_Policy_Transfer_Summary.csv) |
 | W18 benchmark figures | [FDM convergence](04_Reports/weekly/figures/W18_Heston_FDM_Convergence.png), [premium comparison](04_Reports/weekly/figures/W18_Heston_Premium_Comparison.png), [calibration comparison](04_Reports/weekly/figures/W18_Heston_Calibration_Comparison.png), [threshold selection](04_Reports/weekly/figures/W18_Heston_Threshold_Selection.png) |
+| W18 research progress report | [Markdown](04_Reports/weekly/W18_Research_Progress_Report.md), [HTML](04_Reports/weekly/W18_Research_Progress_Report.html), [PDF](04_Reports/weekly/W18_Research_Progress_Report.pdf) |
 
 No separate Week_01_Submission directory is used. Word documents are intentionally excluded from this repository. References to the private Word learning record in research documents are historical; that file is not published here.
 

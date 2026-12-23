@@ -1,0 +1,17 @@
+{
+  "Target_bps": 5.0,
+  "Reference_Budget_bps": 1.25,
+  "Old_Threshold": 0.1652644815183199,
+  "New_Threshold": -1.0,
+  "Fallback_Grid": [
+    200,
+    200,
+    100
+  ],
+  "Latency_Target_ms": 100.0,
+  "Source_Hashes": {
+    "W16_BAW_CRR_Benchmark.ipynb": "017d853542e7c2a679c024ae7db954615690e2e787c907449a3a8e865605b7af",
+    "W18_American_Heston_FDM.ipynb": "b0113fe751584cf36a4d1a6668b6a301978a2b5c47b846c1835d86a8ff4b7983",
+    "W12_Final_Validation.ipynb": "f159ba551fdab02c69e63b03b33d92f801101201a2247b77dc8344848a53cff5"
+  }
+}

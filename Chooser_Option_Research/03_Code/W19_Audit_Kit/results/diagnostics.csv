@@ -1,0 +1,8 @@
+check,count,note
+JPM snapshot,484,"valid 287, screen 193, positive spread after screen 193, no joined model prices"
+W18 separate bounds,1,put K/S=1.2 q=0.0 deficit=0.000103294
+W18 selected with exercise exposure,0,empty group: N/A
+Hybrid_Price below intrinsic,8,IDs 181 182 185 186 193 194 198 206
+American_Heston_FDM below intrinsic,1,IDs 194
+full unstable,6,IDs 134 158 169 170 174 206
+fallback unstable,4,IDs 134 169 170 206

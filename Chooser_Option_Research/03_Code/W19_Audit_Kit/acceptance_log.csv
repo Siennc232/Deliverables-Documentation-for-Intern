@@ -1,0 +1,15 @@
+priority,component,measure,baseline,unit,proposed_check,after,evidence_revision,status
+P0,W17-W18 checkpoint,reuse_key,Case_ID,fields,changed config must skip zero fresh cases,,,planned
+P0,W18 FDM,stable_by_old_screen,210/216,cases,rerun six cases and preserve prior screen,,,planned
+P0,W18 FDM,reference_screen_5bp,36/216,cases,monitor reference resolution by parameter group,,,planned
+P0,W18 FDM,below_intrinsic_in_hybrid_grid,1/216,cases,zero unflagged violations,,,planned
+P0,W18 hybrid,below_intrinsic_before_routing,8/216,cases,zero violations returned as successful quotes,,,planned
+P0,W18 held-out,selected_nonzero_dividend_call_or_put,0/18,cases,test independently and record subgroup selection,,,planned
+P0,W18 held-out,raw_delta_within_5bp,16/18,cases,report paired differences and reference status,,,planned
+P1,W13 Lewis,maximum_test_delta,0.044907835,bps,at most 1 bp on original sample,,,planned
+P1,W13 Lewis,batch_1_kernel_p95,0.228906341,ms,replay under matched conditions,,,planned
+P1,W17 Asian,research_halfwidth_within_5bp,0/15,cases,measure independent halfwidth and timestep sensitivity,,,planned
+P1,Interactive,request_P95,,ms,approximately 100 ms by route including queue and fallback,,,unmeasured
+P1,Market,matched_quote_rows,,rows,match same contract timestamp and units then report 10 and 20 percent spread tests,,,unmeasured
+P1,Deployment,offline_smoke,,test,fresh install and sample invocation,,,unmeasured
+P1,Frontend,price_screen,,test,valid input invalid input and fallback states,,,unmeasured

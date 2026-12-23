@@ -130,6 +130,16 @@ The option-chain filename uses a UTC timestamp; the CSV's retrieval times corres
 | W18 benchmark figures | [FDM convergence](04_Reports/weekly/figures/W18_Heston_FDM_Convergence.png), [premium comparison](04_Reports/weekly/figures/W18_Heston_Premium_Comparison.png), [calibration comparison](04_Reports/weekly/figures/W18_Heston_Calibration_Comparison.png), [threshold selection](04_Reports/weekly/figures/W18_Heston_Threshold_Selection.png) |
 | W18 research progress report | [Markdown](04_Reports/weekly/W18_Research_Progress_Report.md), [HTML](04_Reports/weekly/W18_Research_Progress_Report.html), [PDF](04_Reports/weekly/W18_Research_Progress_Report.pdf) |
 
+## Week 19 deliverables
+
+| Deliverable | File |
+|----|----|
+| W19 historical accuracy audit notebook | [W19_01_Historical_Accuracy_Audit.ipynb](03_Code/W19_01_Historical_Accuracy_Audit.ipynb) |
+| W19 audit source kit and engineering audit | [audit kit ZIP](03_Code/W19_Audit_Kit.zip), [engineering audit](03_Code/W19_Audit_Kit/W19_Engineering_Audit.md) |
+| W19 data inventory | [W19_01_Data_Inventory.csv](02_Data/processed/W19_01/W19_01_Data_Inventory.csv) |
+| W19 chooser, American, Asian, and FDM analysis tables | [chooser test](03_Code/W19_01_audit/analysis/W19_01_Chooser_Test.csv), [chooser stress](03_Code/W19_01_audit/analysis/W19_01_Chooser_Stress.csv), [American accuracy](03_Code/W19_01_audit/analysis/W19_01_American_Accuracy.csv), [Asian reliability](03_Code/W19_01_audit/analysis/W19_01_Asian_MC_Reliability.csv), [FDM reference accuracy](03_Code/W19_01_audit/analysis/W19_01_FDM_Reference_Accuracy.csv) |
+| W19 audit figures | [Chooser accuracy](04_Reports/weekly/figures/W19_01_Chooser_Accuracy.png), [American accuracy](04_Reports/weekly/figures/W19_01_American_Accuracy.png), [Asian MC reliability](04_Reports/weekly/figures/W19_01_Asian_MC_Reliability.png) |
+
 No separate Week_01_Submission directory is used. Word documents are intentionally excluded from this repository. References to the private Word learning record in research documents are historical; that file is not published here.
 
 ## Data and validation status
@@ -148,4 +158,4 @@ The reusable module is `03_Code/src/W01_data_extraction.py`. With `03_Code` on P
 
 ## Next stage
 
-Weeks 9–12 audited the synthetic Heston labels and compared Fourier pricing with ML. Weeks 13–14 benchmarked pricing accuracy/runtime and explored American-option early-exercise premiums with CRR trees. Week 17 developed adaptive Asian Monte Carlo precision allocation and tested a group-split BAW applicability policy. Week 18 compared Heston FDM calibration and hybrid-policy behavior. Market calibration and hedging validation remain future work.
+Weeks 9–12 audited the synthetic Heston labels and compared Fourier pricing with ML. Weeks 13–14 benchmarked pricing accuracy/runtime and explored American-option early-exercise premiums with CRR trees. Week 17 developed adaptive Asian Monte Carlo precision allocation and tested a group-split BAW applicability policy. Week 18 compared Heston FDM calibration and hybrid-policy behavior. Week 19 added an evidence audit, revised accuracy and latency baselines, implementation priorities, and independent verification findings. Market calibration and hedging validation remain future work.

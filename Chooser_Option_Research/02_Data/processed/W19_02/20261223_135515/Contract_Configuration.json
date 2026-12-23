@@ -1,0 +1,242 @@
+[
+  {
+    "case_id": "73",
+    "kind": "call",
+    "params": {
+      "S": 239.7100067,
+      "K": 287.65200804,
+      "r": 0.04,
+      "q": 0.0,
+      "v0": 0.04,
+      "theta": 0.04,
+      "kappa": 2.0,
+      "xi": 0.15,
+      "rho": -0.6,
+      "T": 0.2493150684931507
+    },
+    "original_grid": [
+      200,
+      200,
+      100
+    ],
+    "original_american": 0.273343085865193,
+    "original_european": 0.2733425548727306,
+    "reason": "Zero-dividend call discrepancy"
+  },
+  {
+    "case_id": "74",
+    "kind": "call",
+    "params": {
+      "S": 239.7100067,
+      "K": 287.65200804,
+      "r": 0.04,
+      "q": 0.0,
+      "v0": 0.04,
+      "theta": 0.04,
+      "kappa": 2.0,
+      "xi": 0.6,
+      "rho": -0.6,
+      "T": 0.2493150684931507
+    },
+    "original_grid": [
+      200,
+      200,
+      100
+    ],
+    "original_american": 0.1166163503533064,
+    "original_european": 0.1166124557218119,
+    "reason": "Zero-dividend call discrepancy"
+  },
+  {
+    "case_id": "134",
+    "kind": "put",
+    "params": {
+      "S": 239.7100067,
+      "K": 191.76800536,
+      "r": 0.04,
+      "q": 0.0,
+      "v0": 0.04,
+      "theta": 0.04,
+      "kappa": 2.0,
+      "xi": 0.6,
+      "rho": -0.6,
+      "T": 2.0
+    },
+    "original_grid": [
+      400,
+      400,
+      200
+    ],
+    "original_american": 6.337524134973671,
+    "original_european": 5.815155883939503,
+    "reason": "Unstable put reference"
+  },
+  {
+    "case_id": "158",
+    "kind": "put",
+    "params": {
+      "S": 239.7100067,
+      "K": 239.7100067,
+      "r": 0.04,
+      "q": 0.0,
+      "v0": 0.04,
+      "theta": 0.04,
+      "kappa": 2.0,
+      "xi": 0.6,
+      "rho": -0.6,
+      "T": 1.0
+    },
+    "original_grid": [
+      400,
+      400,
+      200
+    ],
+    "original_american": 14.075153486138218,
+    "original_european": 13.090675361005829,
+    "reason": "Unstable put reference"
+  },
+  {
+    "case_id": "169",
+    "kind": "put",
+    "params": {
+      "S": 239.7100067,
+      "K": 239.7100067,
+      "r": 0.04,
+      "q": 0.0,
+      "v0": 0.04,
+      "theta": 0.04,
+      "kappa": 2.0,
+      "xi": 0.15,
+      "rho": -0.6,
+      "T": 2.0
+    },
+    "original_grid": [
+      400,
+      400,
+      200
+    ],
+    "original_american": 19.95036260247778,
+    "original_european": 17.77380014770143,
+    "reason": "Unstable put reference"
+  },
+  {
+    "case_id": "170",
+    "kind": "put",
+    "params": {
+      "S": 239.7100067,
+      "K": 239.7100067,
+      "r": 0.04,
+      "q": 0.0,
+      "v0": 0.04,
+      "theta": 0.04,
+      "kappa": 2.0,
+      "xi": 0.6,
+      "rho": -0.6,
+      "T": 2.0
+    },
+    "original_grid": [
+      400,
+      400,
+      200
+    ],
+    "original_american": 18.698672237865463,
+    "original_european": 16.458942457865035,
+    "reason": "Unstable put reference"
+  },
+  {
+    "case_id": "174",
+    "kind": "put",
+    "params": {
+      "S": 239.7100067,
+      "K": 239.7100067,
+      "r": 0.04,
+      "q": 0.02,
+      "v0": 0.04,
+      "theta": 0.04,
+      "kappa": 2.0,
+      "xi": 0.6,
+      "rho": -0.6,
+      "T": 2.0
+    },
+    "original_grid": [
+      400,
+      400,
+      200
+    ],
+    "original_american": 20.51984201834798,
+    "original_european": 19.095693824561184,
+    "reason": "Unstable put reference"
+  },
+  {
+    "case_id": "194",
+    "kind": "put",
+    "params": {
+      "S": 239.7100067,
+      "K": 287.65200804,
+      "r": 0.04,
+      "q": 0.0,
+      "v0": 0.04,
+      "theta": 0.04,
+      "kappa": 2.0,
+      "xi": 0.6,
+      "rho": -0.6,
+      "T": 1.0
+    },
+    "original_grid": [
+      200,
+      200,
+      100
+    ],
+    "original_american": 47.94194737914,
+    "original_european": 40.35997390703488,
+    "reason": "Intrinsic value violation"
+  },
+  {
+    "case_id": "206",
+    "kind": "put",
+    "params": {
+      "S": 239.7100067,
+      "K": 287.65200804,
+      "r": 0.04,
+      "q": 0.0,
+      "v0": 0.04,
+      "theta": 0.04,
+      "kappa": 2.0,
+      "xi": 0.6,
+      "rho": -0.6,
+      "T": 2.0
+    },
+    "original_grid": [
+      400,
+      400,
+      200
+    ],
+    "original_american": 48.31815929586992,
+    "original_european": 38.48770884018818,
+    "reason": "Unstable put reference"
+  },
+  {
+    "case_id": "BOUNDS_PUT",
+    "kind": "put",
+    "params": {
+      "S": 239.7100067,
+      "K": 287.65200804,
+      "T": 1.0,
+      "r": 0.0416,
+      "q": 0.0,
+      "v0": 0.03484465109719529,
+      "theta": 0.03484465109719529,
+      "kappa": 2.0,
+      "xi": 0.35,
+      "rho": -0.6
+    },
+    "original_grid": [
+      200,
+      200,
+      100
+    ],
+    "original_american": 47.941898046204074,
+    "original_european": 40.30012898186111,
+    "reason": "Independent intrinsic violation"
+  }
+]

@@ -139,6 +139,7 @@ The option-chain filename uses a UTC timestamp; the CSV's retrieval times corres
 | W19 data inventory | [W19_01_Data_Inventory.csv](02_Data/processed/W19_01/W19_01_Data_Inventory.csv) |
 | W19 chooser, American, Asian, and FDM analysis tables | [chooser test](03_Code/W19_01_audit/analysis/W19_01_Chooser_Test.csv), [chooser stress](03_Code/W19_01_audit/analysis/W19_01_Chooser_Stress.csv), [American accuracy](03_Code/W19_01_audit/analysis/W19_01_American_Accuracy.csv), [Asian reliability](03_Code/W19_01_audit/analysis/W19_01_Asian_MC_Reliability.csv), [FDM reference accuracy](03_Code/W19_01_audit/analysis/W19_01_FDM_Reference_Accuracy.csv) |
 | W19 audit figures | [Chooser accuracy](04_Reports/weekly/figures/W19_01_Chooser_Accuracy.png), [American accuracy](04_Reports/weekly/figures/W19_01_American_Accuracy.png), [Asian MC reliability](04_Reports/weekly/figures/W19_01_Asian_MC_Reliability.png) |
+| W19_02 targeted FDM reliability reproduction (Dec. 23 run) | [contract configuration](02_Data/processed/W19_02/20261223_135515/Contract_Configuration.json), [selected hybrid cases](02_Data/processed/W19_02/20261223_135515/Selected_Hybrid_Cases.csv), [baseline reproduction checks](02_Data/processed/W19_02/20261223_135515/W19_02_Baseline_Reproduction.csv) |
 
 No separate Week_01_Submission directory is used. Word documents are intentionally excluded from this repository. References to the private Word learning record in research documents are historical; that file is not published here.
 
